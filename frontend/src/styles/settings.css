@@ -1,0 +1,66 @@
+.settings-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.settings-page h1 {
+  font-size: 28px;
+  margin: 0;
+  color: #e2e8f0;
+}
+
+.settings-section {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 24px;
+}
+
+.settings-section h2 {
+  font-size: 20px;
+  margin: 0 0 16px 0;
+  color: #e2e8f0;
+}
+
+.setting-item {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.setting-item label {
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.setting-item input,
+.setting-item select {
+  padding: 10px 12px;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  color: #e2e8f0;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.setting-item input:focus,
+.setting-item select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.settings-section p {
+  color: #cbd5e1;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.settings-section .btn {
+  align-self: flex-start;
+  margin-top: 12px;
+}
